@@ -1,0 +1,15 @@
+{
+  "client_id": "1585003712739278961",
+  "details_template": "{channel}",
+  "state": "auf Twitch",
+  "show_timer": true,
+  "show_avatar": true,
+  "poll_seconds": 2,
+  "button_label": "Stream ansehen",
+  "ignore_titles": [
+    "following", "folge ich", "browse", "durchsuchen", "entdecken", "home", "startseite",
+    "esports", "music", "musik", "drops", "search", "suche", "dashboard", "settings",
+    "einstellungen", "directory", "verzeichnis", "clips", "videos", "turbo", "inventory",
+    "inventar", "subscriptions", "abos", "wallet", "login", "anmelden", "sign up"
+  ]
+}
